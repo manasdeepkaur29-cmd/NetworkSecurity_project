@@ -1,5 +1,5 @@
 import logging
-from src.logger import logging
+from networksecurity.logging.logger import logging
 import sys
 
 
@@ -32,6 +32,15 @@ class CustomException(Exception):
 
     def __str__(self):
         return self.error_message 
+
+
+    
+
+
+ 
+
+   
+
 
 
 
