@@ -1,2 +1,8 @@
-venv
+venv/
+venv_backup/
 .env
+
+__pycache__/
+*.pyc
+
+logs/
