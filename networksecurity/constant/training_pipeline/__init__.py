@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 """
-defining common constant variables for tarining pipepline
+defining common constant variables for training pipepline
 """
 TARGET_COLUMN="Result"
 PIPELINE_NAME: str = "NetworkSecurity"
@@ -12,6 +12,8 @@ ARTIFACT_DIR : str ="Artifacts"
 FILE_NAME: str ="phishingData.csv"
 TRAIN_FILE_NAME: str ="train.csv"
 TEST_FILE_NAME : str ="test.csv"
+
+SCHEMA_FILE_PATH=os.path.join("data_schema","schema.yaml")
 
 """
 data ingestion related constant start with DATA_INGESTION VAR NAME
@@ -27,3 +29,21 @@ DATA_INGESTION_TRAIN_TEST_SPLIT_RATION: float = 0.2
 """
 target_column,file_name,daat_ingestion_collection,data_ingestion_database-cannot give by myself
 """
+
+
+
+
+"""
+Data Validation related constants start with DATA_VALIDATION variable name
+"""
+
+DATA_VALIDATION_DIR_NAME: str = "data_validation"
+DATA_VALIDATION_VALID_DIR: str = "validated"
+DATA_VALIDATION_INVALID_DIR: str = "invalid"
+DATA_VALIDATION_DRIFT_REPORT_DIR: str = "drift_report"
+DATA_VALIDATION_DRIFT_REPORT_FILE_NAME: str = "report.yaml"
+
+
+
+
+
