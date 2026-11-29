@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/DELL/Desktop/Network Security Project/mlruns/0/models/m-8b5b36db85264f7caa3cf7c020a28181/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-8b5b36db85264f7caa3cf7c020a28181
+model_size_bytes: 3946596
+model_uuid: m-8b5b36db85264f7caa3cf7c020a28181
+prompts: null
+run_id: ffb6e952c074497cbe4b8dd564e74b4e
+utc_time_created: '2026-11-29 20:05:46.521572'
