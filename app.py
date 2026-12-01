@@ -89,9 +89,13 @@ async def predict_route(request:Request,file:UploadFile=File(...)):
        print("HTML CONVERSION SUCCESSFUL")
 
        return templates.TemplateResponse(
-          "table.html",
-       {"request": request, "table": table_html}
+        request=request,
+        name="table.html",
+        context={"table": table_html}
 )
+
+
+
     except Exception as e:
         raise NetworkSecurityException(e,sys)
 
