@@ -29,6 +29,8 @@ from sklearn.neighbors import KNeighborsClassifier
 
 from sklearn.model_selection import GridSearchCV
 import mlflow
+import dagshub
+dagshub.init(repo_owner='manasdeepthe29', repo_name='NetworkSecurity_project', mlflow=True)
 
 
 class ModelTrainer:
@@ -140,6 +142,8 @@ class ModelTrainer:
         Network_Model=NetworkModel(preprocesor_obj,best_model)
 
         save_object(self.model_trainer_config.trained_model_file_path,Network_Model)
+
+        save_object("final_model/model.pkl",best_model)
 
         model_trainer_artifact=ModelTrainerArtifact(
                 trained_model_file_path=self.model_trainer_config.trained_model_file_path,
