@@ -22,6 +22,8 @@ class TrainingPipelineConfig:
             timestamp
         )
 
+        self.model_dir=os.path.join("final_model")
+
         self.timestamp: str = timestamp
 
 
