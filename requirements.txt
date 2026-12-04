@@ -3,7 +3,7 @@ pandas
 numpy
 pymongo
 certifi
-scikit-learn
+scikit-learn==1.9.1
 dill
 pyaml
 mlflow
