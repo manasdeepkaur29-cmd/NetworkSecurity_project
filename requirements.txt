@@ -10,6 +10,8 @@ mlflow
 dagshub
 fastapi
 uvicorn
-
+opentelemetry-api==1.45.0
+opentelemetry-sdk==1.45.0
+opentelemetry-semantic-conventions==0.66b0
 
 #-e .
