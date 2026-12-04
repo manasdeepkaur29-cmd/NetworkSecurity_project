@@ -30,7 +30,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.model_selection import GridSearchCV
 import mlflow
 import dagshub
-dagshub.init(repo_owner='manasdeepthe29', repo_name='NetworkSecurity_project', mlflow=True)
+
 
 
 class ModelTrainer:
@@ -45,6 +45,7 @@ class ModelTrainer:
 
     def track_mlflow(self,best_model,classification_metric):
             try:
+                dagshub.init(repo_owner='manasdeepthe29', repo_name='NetworkSecurity_project', mlflow=True)
                 with mlflow.start_run():
                     f1_score=classification_metric.f1_score
                     precision_score=classification_metric.precision_score
