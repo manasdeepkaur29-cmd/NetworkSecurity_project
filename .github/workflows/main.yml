@@ -1,4 +1,4 @@
-
+```yaml
 name: workflow
 
 on:
@@ -92,6 +92,7 @@ jobs:
       - name: Run Docker Image to serve users
         env:
           MONGO_DB_URL: ${{ secrets.MONGO_DB_URL }}
+          DAGSHUB_USER_TOKEN: ${{ secrets.DAGSHUB_USER_TOKEN }}
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           AWS_REGION: ${{ secrets.AWS_REGION }}
@@ -101,6 +102,7 @@ jobs:
             --ipc="host" \
             --name=networksecurity \
             -e MONGO_DB_URL="$MONGO_DB_URL" \
+            -e DAGSHUB_USER_TOKEN="$DAGSHUB_USER_TOKEN" \
             -e AWS_ACCESS_KEY_ID="$AWS_ACCESS_KEY_ID" \
             -e AWS_SECRET_ACCESS_KEY="$AWS_SECRET_ACCESS_KEY" \
             -e AWS_REGION="$AWS_REGION" \
